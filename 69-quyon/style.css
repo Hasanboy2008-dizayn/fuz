@@ -1,0 +1,27 @@
+body{
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	background-color: #8357eb;
+	width: 100vw;
+	height: 100vh;
+}
+main{
+	transition: all 0.5s ;
+	-webkit-text-stroke: 4px #d6f4f4;
+	font-variation-settings: "weight" 900, "ital" 1;
+	font-size: 15rem;
+	text-align: center;
+	color: transparent;
+	font-family: "Meta", sans-serif;
+	text-shadow: 10px 10px 0px #07bccc, 15px 15px 0px #e601ec, 20px 20px 0px #e9019a, 25px 25px 0px #f40468, 
+				45px 45px 10px #482896;
+				cursor: pointer;
+}
+main:hover{
+	font-variation-settings: "weight" 100, "itail" 0;
+	text-shadow: none;
+}

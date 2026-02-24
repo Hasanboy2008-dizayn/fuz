@@ -1,0 +1,66 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Franklin Gothic Medium", cursive;
+}
+body{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	background: #eee;
+	gap: 30px;
+}
+.drop{
+	position: relative;
+	width: 250px;
+	height: 250px;
+	border-radius: 50%;
+	background: #ccc;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 2em;
+	color: #000;
+	filter: drop-shadow(4px 4px 10px #8be8e5);
+	box-shadow: inset 10px 10px 10px rgba(0, 0, 0, 0.05),
+					  15px 25px 10px rgba(0, 0, 0, 0.05), 
+					  15px 20px 20px rgba(0, 0, 0, 0.05), 
+					  inset -10px -10px 15px rgba(255, 255, 255, 0.9);
+}
+.drop::before{
+	content: "";
+	position: absolute;
+	top: 55px;
+	left: 35px;
+	background: #fff;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	filter: blur(2px);
+}
+.drop::after{
+	content: "";
+	position: absolute;
+	top: 35px;
+	left: 70px;
+	background: #fff;
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	filter: blur(2px);
+}
+span{
+	font-size: 4em;
+}
+.drop img{
+	color: #ff5353;
+	font-size: 2em;
+	width: 180px;
+	height: 180px;
+	margin-top: 20px;
+}
+.ja{
+	color: #000;
+}

@@ -1,0 +1,32 @@
+body{
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+h1{
+	margin: 0;
+}
+.box{
+	height: 200px;
+	width: 300px;
+	border-radius: 10px;
+	overflow: hidden;
+	border: 1px solid #333;
+	background: #555;
+}
+.hid-box{
+	top: 100%;
+	position: relative;
+	transition: all .3s ease-out;
+	background: orangered;
+	height: 100%;
+	padding: 7px;
+	color: white;
+	text-align: center;
+	border-radius: 10px;
+}
+.box:hover > .hid-box{
+	top: 0;
+}

@@ -1,0 +1,57 @@
+body{
+	background: #242424;
+}
+.emoji{
+	width: 180px;
+	height: 180px;
+	background: radial-gradient( circle, #fdda36, #fdda36, #fdda36);
+	border-radius: 50%;
+	position: relative;
+	margin: 20px auto;
+}
+.eye-1, .eye-2{
+	position: absolute;
+	width: 38px;
+	height: 40px;
+	background: #fdfdfd;
+	border: 1px solid #cecece;
+	border-radius: 50%;
+}
+.eye-1{
+	top: 45px;
+	left: 40px;
+}
+.eye-2{
+	top: 45px;
+	right: 40px;
+}
+.m{
+	width: 20px;
+	height: 20px;
+	background: #000;
+	border-radius: 50%;
+	margin: auto;
+	animation: ani 5s infinite;
+}
+.mouth{
+	position: absolute;
+	bottom: 45px;
+	left: 60px;
+	width: 60px;
+	height: 8px;
+	border-radius: 10px;
+	background: #a5680b;
+	animation: ani1 5s infinite;	
+}
+@keyframes ani{
+	to{
+		transform: translateY(9px);
+	}
+}
+@keyframes ani1{
+	to{
+		bottom: 30px;
+		height: 32px;
+		border-radius: 0 0 50px 50px;
+	}
+}

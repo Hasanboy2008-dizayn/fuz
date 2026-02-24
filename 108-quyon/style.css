@@ -1,0 +1,64 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Nunito", sans-serif;
+}
+body{
+	background-color: #080202;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100vh;
+}
+.container{
+	display: flex;
+}
+.static-text{
+	color: #ff0303;
+	font-size: 70px;
+	font-weight: normal;
+}
+.dynamic-text{
+	margin-left: 1.3em;
+	height: 90px;
+	line-height: 90px;
+	overflow: hidden;
+}
+.dynamic-text li{
+	list-style: none;
+	color: #fff80a;
+	font-size: 60px;
+	font-weight: 500;
+	position: relative;
+	top: 0;
+	animation: ani 12s steps(4) infinite;
+}
+@keyframes ani{
+	100%{
+		top: -360px;
+	}
+}
+.dynamic-text li span{
+	position: relative;
+	margin: 5px 0;
+	line-height: 80px;
+}
+.dynamic-text li span::after{
+	content: "";
+	position: absolute;
+	left: 0;
+	height: 100%;
+	width: 100%;
+	background-color: #080202;
+	border-left: 5px solid #fff80a;
+	animation: ani1 3s steps(10) infinite;
+}
+@keyframes ani1{
+	40%, 60%{
+		left: calc(100% + 30px);
+	}
+	100%{
+		left: 0;
+	}
+}

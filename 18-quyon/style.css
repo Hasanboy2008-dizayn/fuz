@@ -1,0 +1,27 @@
+*{
+	margin: 0;
+	padding: 0;
+	background: #000;
+}
+.wrapper{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+.box{
+	width: 200px;
+	height: 200px;
+	background: deepskyblue;
+	animation: animate 1.5s both infinite;
+	border-radius: 50%;
+}
+@keyframes animate{
+	50%{
+		transform: scale(0.05);
+		opacity: .1;
+	}
+	100%{
+		transform: scale(1);
+	}
+}

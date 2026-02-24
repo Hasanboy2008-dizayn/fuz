@@ -1,0 +1,46 @@
+body{
+	background-color: #4aa;
+	box-sizing: border-box;
+}
+.bar{
+	margin-top: 200px;
+	margin-left: 100px;
+	background-color: black;
+	border: 2px solid #4aa;
+	border-radius: 60px;
+	width: 400px;
+}
+.load{
+	background-color: cyan;
+	width: 20px;
+	height: 20px;
+	margin: 0px;
+	padding: 0px;
+	position: relative;
+	border-radius: 20px;
+	animation-name: ani;
+	animation-duration: 2s;
+	animation-iteration-count: 5;
+	animation-fill-mode: forwards;
+	animation-direction: alternate;
+	animation-timing-function: ease-in;
+	box-shadow: 2px 4px 10px 4px #4aa;
+}
+@keyframes ani{
+	0%{
+		top: 0px;
+		left: 0px;
+	}
+	25%{
+		top: 0px;
+		left: 5%;
+	}
+	75%{
+		top: 0px;
+		left: 200px;
+	}
+	100%{
+		top: 0px;
+		left: 379px;
+	}
+}

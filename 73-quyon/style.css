@@ -1,0 +1,97 @@
+.candle{
+	height: 100vh;
+	background: #000;
+	padding-top: 50px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.fire{
+	position: relative;
+	width: 50px;
+	height: 100px;
+	margin-left: -45px;
+}
+.fire1{
+	width: 50px;
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	height: 100px;
+	background-color: #fcf3a5;
+	border-radius: 0 1000%;
+	transform: rotate(20deg);
+	transform-origin: bottom right;
+	animation: ani 5s linear infinite;
+	filter: drop-shadow(0 0 40px #ffdc42);
+}
+@keyframes ani{
+	0%{
+		transform: rotate(30deg) scale(1.1);
+	}
+	50%{
+		transform: rotate(20deg);
+	}
+	100%{
+		transform: rotate(30deg) scale(1.1);
+	}
+}
+
+.fire2{
+	width: 25px;
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	height: 60px;
+	background-color: #ffd932;
+	border-radius: 0 1000%;
+	transform: rotate(-10deg);
+	transform-origin: bottom right;
+	animation: ani2 4s linear infinite;
+	animation-delay: 0.5s;
+	filter: drop-shadow(0 0 5px #ffd932);
+}
+
+@keyframes ani2{
+	0%{
+		transform: rotate(-5deg) scale(1.1);
+	}
+	50%{
+		transform: rotate(-10deg);
+	}
+	100%{
+		transform: rotate(-5deg) scale(1.1);
+	}
+}
+
+.fire3{
+	width: 15px;
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	height: 25px;
+	background-color: #7fa5ff;
+	border-radius: 0 1000%;
+	transform-origin: bottom right;
+	animation: ani3 2s linear infinite;
+	animation-delay: 1s;
+	filter: drop-shadow(0 0 15px #7fa5ff);
+}
+
+@keyframes ani3{
+	0%{
+		transform: rotate(0deg) scale(1.1);
+	}
+	50%{
+		transform: rotate(5deg);
+	}
+	100%{
+		transform: rotate(0deg) scale(1.1);
+	}
+}
+.wax{
+	width: 50px;
+	height: 90px;
+	background-color: #ffffdf;
+	border-radius: 10px 10px 0 0;
+}

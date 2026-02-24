@@ -1,0 +1,72 @@
+body{
+	background: #0f0f0f;
+}
+.bulb{
+	width: 250px;
+	height: 250px;
+	margin-top: 30px;
+	margin: auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+.g{
+	width: 178px;
+	height: 185px;
+	z-index: 1;
+	border: 1px solid #d8b80040;
+	background: linear-gradient(#fff, #ffff00);
+	border-radius: 50%;
+	margin-bottom: -7px;
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
+	filter: drop-shadow(0 0 25px #d8b800);
+	animation: ani 4s linear infinite;
+}
+.g div{
+	width: 45px;
+	height: 105px;
+	font-family: sans-serif;
+	font-weight: 0.8;
+	letter-spacing: -1px;
+	color: #d8b800;
+	text-shadow: 0 0 10px #d8b800;
+	border-left: 2px solid #d8b800;
+	border-right: 2px solid #d8b800;
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+}
+.t{
+	width: 70px;
+	height: 60px;
+	background: #818181;
+	z-index: 2;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-evenly;
+	align-items: center;
+}
+.s{
+	width: 75px;
+	height: 6px;
+	background: #c5c5c5;
+	border-radius: 5px;
+	transform: rotate(-5deg);
+}
+.f{
+	width: 24px;
+	height: 24px;
+	background: #6e6e6e;
+	border-radius: 50%;
+	margin-top: -12px;
+}
+@keyframes ani{
+	to{
+		border: 1px solid #d8b80040;
+		background: radial-gradient(#00000000 40%, #ffff0035);
+		filter: drop-shadow(0 0 0px #d8b800);
+	}
+}

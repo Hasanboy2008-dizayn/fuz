@@ -1,0 +1,24 @@
+body{
+	display: flex;
+	justify-content: center;
+	background-color: black;
+}
+.yurak{
+	position: relative;
+	height: 160px;
+	width: 100px;
+	background-color: rgb(255, 233, 66);
+	border-radius: 200px 200px 0 0;
+	transform: rotate(45deg);
+	}
+.yurak::before{
+	content: "";
+	position: absolute;
+	background-color: rgb(255, 233, 66);
+	height: 160px;
+	width: 100px;
+	transform: rotate(-90deg);
+	border-radius: 200px 200px 0 0;
+	left: -30px;
+	top: 30px;
+}

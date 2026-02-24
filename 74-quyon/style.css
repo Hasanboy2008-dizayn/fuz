@@ -1,0 +1,93 @@
+body{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	background: #262626;
+}
+.container{
+	height: 300px;
+	width: 300px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	clip-path: polygon(ed6c30);
+}
+.items{
+	position: absolute;
+	background-color: black;
+	animation: ani 2s alternate infinite;
+}
+.items1{
+	width: 200px;
+	height: 200px;
+	animation-delay: 0s;
+}
+
+.items2{
+	width: 180px;
+	height: 180px;
+	animation-delay: 0.2s;
+}
+
+.items3{
+	width: 160px;
+	height: 160px;
+	animation-delay: 0.4s;
+}
+
+.items4{
+	width: 140px;
+	height: 140px;
+	animation-delay: 0.6s;
+}
+
+.items5{
+	width: 120px;
+	height: 120px;
+	animation-delay: 0.8s;
+}
+
+.items6{
+	width: 100px;
+	height: 100px;
+	animation-delay: 1s;
+}
+
+.items7{
+	width: 80px;
+	height: 80px;
+	animation-delay: 1.2s;
+}
+
+.items8{
+	width: 60px;
+	height: 60px;
+	animation-delay: 1.4s;
+}
+
+.items9{
+	width: 40px;
+	height: 40px;
+	animation-delay: 1.6s;
+}
+
+.items10{
+	width: 20px;
+	height: 20px;
+	animation-delay: 1.8s;
+}
+
+.items11{
+	width: 10px;
+	height: 10px;
+	animation-delay: 2s;
+}
+@keyframes ani{
+	0%{
+		background: rgb(0, 217, 255);
+	}
+	100%{
+		background: #000;
+	}
+}

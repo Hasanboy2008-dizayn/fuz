@@ -1,0 +1,22 @@
+body{
+	margin: 0;
+	padding: 0;
+	background: #000;
+}
+button{
+	width: 200px;
+	height: 40px;
+	background: linear-gradient(91deg, #e91e63, #f700ff, #e91e63);
+	color: white;
+	border-radius: 20px;
+	position: relative;
+	overflow: hidden;
+	cursor: pointer;
+	font-weight: bold;
+	letter-spacing: 2px;
+	transition: 800ms ease-in-out;
+
+}
+button:hover{
+	background-position-x: 500px;
+}

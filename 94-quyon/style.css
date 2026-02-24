@@ -1,0 +1,46 @@
+body{
+	background: #000;
+}
+.rippe{
+	width: 100px;
+	height: 100px;
+	margin: 20px auto;
+	position: relative;
+}
+.rippe div{
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	border: 2px solid red;
+	animation: ani 1s cubic-bezier(0.3, .54, .6, .63) infinite;
+	border-radius: 50%;
+}
+.rippe div:nth-child(2){
+	animation-delay: 0.5s
+}
+@keyframes ani{
+	0%{
+		width: 0;
+		height: 0;
+		opacity: 0;
+	}
+
+	5%{
+		width: 0;
+		height: 0;
+		opacity: 0;
+	}
+
+	5.1%{
+		width: 0;
+		height: 0;
+		opacity: 1;
+	}
+
+	100%{
+		width: 88px;
+		height: 88px;
+		opacity: 0;
+	}
+}
